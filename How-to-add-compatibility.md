@@ -1,2 +1,3 @@
-The ItemIDPlugin includes wrappers for all fields that uses IDs, and by extension if you plan for your mod to be compatible with the patcher, you should not access the fields changed directly in your main methods. The ambiguity will make your mod error (trying to access byte field but it's actually an int)
-An example can be seen in [ItemLibrary's wrapper](https://github.com/NotestQ/ItemLibrary/blob/main/Wrappers/IDPatcherCompatibility.cs)
+The ItemIDPlugin includes wrappers for all fields that uses IDs, and by extension if you plan for your mod to be compatible with the patcher, you should not access the fields changed directly in your main methods. The ambiguity will make your mod error (trying to access byte field but it's actually an int)  
+  
+An example can be seen in [ItemLibrary's wrapper](https://github.com/NotestQ/ItemLibrary/blob/main/Wrappers/IDPatcherCompatibility.cs). Making such a wrapper that would come with the IDPlugin itself is, for maybe not obvious reasons, not possible as far as I know, thus you need to make your own implementation.
